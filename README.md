@@ -22,7 +22,7 @@ Text-to-SQL on curated benchmarks is near human level: about 75% dev / 82% test 
 
 | Year | Paper | Key point | Tag |
 |---|---|---|---|
-| 2026 | ReViSQL, [arXiv 2603.20004](https://arxiv.org/abs/2603.20004) | Claims human-level on BIRD; introduces BIRD-Verified; 46.7% Spider 2-SQLite, 55.6% Spider 2-Snow | [V] |
+| 2026 | ReViSQL, "Human-Level Text-to-SQL via Reinforcement Learning on Verified Data", [arXiv 2603.20004](https://arxiv.org/abs/2603.20004) | Claims human-level on BIRD; introduces BIRD-Verified; 46.7% Spider 2-SQLite, 55.6% Spider 2-Snow | [V] |
 | 2026 | Agentic-SQL Revisited: autonomy taxonomy and benchmark analysis, [arXiv 2608.15389](https://arxiv.org/abs/2608.15389) | Survey; notes Spider 2.0 numbers are not comparable across papers | [V] |
 | 2026 | Reimagining Text-to-SQL: survey of LLM architectures, [arXiv 2611.00171](https://arxiv.org/abs/2611.00171) | Latest survey | [V] |
 | 2026 | Learning dynamic workflows for text-to-SQL, [arXiv 2602.15564](https://arxiv.org/abs/2602.15564) | Agentic workflow selection | [V] |
